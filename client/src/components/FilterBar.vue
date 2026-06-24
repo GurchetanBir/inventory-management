@@ -101,19 +101,13 @@ export default {
 </script>
 
 <style scoped>
+/* Plain flex wrapper — positioning/background handled by topbar */
 .filters-bar {
-  background: #f8fafc;
-  border-bottom: 1px solid #e2e8f0;
-  padding: 0.75rem 0;
-  position: sticky;
-  top: 70px;
-  z-index: 90;
+  display: flex;
+  align-items: center;
 }
 
 .filters-container {
-  max-width: 1600px;
-  margin: 0 auto;
-  padding: 0 2rem;
   display: flex;
   align-items: center;
   gap: 1rem;
@@ -132,11 +126,9 @@ export default {
   gap: 0.5rem;
 }
 
+/* Hide labels — the select placeholder options act as labels in the topbar context */
 .filter-group label {
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: #64748b;
-  white-space: nowrap;
+  display: none;
 }
 
 .filter-select {
@@ -149,7 +141,7 @@ export default {
   cursor: pointer;
   transition: all 0.2s;
   font-weight: 500;
-  min-width: 140px;
+  min-width: 110px;
 }
 
 .filter-select:hover {
